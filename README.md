@@ -10,6 +10,7 @@
   <b>Systems Engineering @ UNSA</b> · Arequipa, Peru<br/>
   I build AI-driven systems — multi-agent architectures, RAG pipelines, and scalable backends.
 </p>
+
 ---
 
 ### ✧ About Me
