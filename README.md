@@ -15,10 +15,10 @@ I approach engineering from first principles: understanding problems at their ro
 
 Current focus:
 
-- ✦ Applied artificial intelligence and multi-agent systems
-- ✦ Software architecture and backend development
-- ✦ Decentralized technologies and blockchain
-- ✦ Process automation and digital product development
+- Applied artificial intelligence and multi-agent systems
+- Software architecture and backend development
+- Decentralized technologies and blockchain
+- Process automation and digital product development
 
 ---
 
@@ -61,5 +61,5 @@ Current focus:
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A855F7,50:51218A,100:160D24&height=100&section=footer" width="100%" alt="footer" />
-  <p><i>✦ Building ideas, line by line. ✦</i></p>
+  <!-- <p><i>✦ Building ideas, line by line. ✦</i></p> -->
 </div>
