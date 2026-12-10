@@ -2,15 +2,9 @@
   <img src="./assets/banners.gif" width="100%" alt="Alisson — Galaxy Tech Banner" />
 </div>
 
-<h3 align="center">✦ Hi, I'm Alisson ✦</h3>
-
 <p align="center">
-  Systems Engineering student at UNSA.<br/>
-  I design and build scalable digital products at the intersection of <b>software engineering, applied AI, and systems architecture</b>.
-</p>
-
-<p align="center">
-  <sub>Peru · Systems Engineering · Software & AI</sub>
+  <b>Systems Engineering @ UNSA</b> · Arequipa, Peru<br/>
+  I build AI-driven systems — multi-agent architectures, RAG pipelines, and scalable backends.
 </p>
 
 ---
@@ -42,23 +36,11 @@ Current focus:
 
 ---
 
-### ✧ Domains
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AI_%26_Agents-A855F7?style=flat-square" alt="AI and Agents" />
-  <img src="https://img.shields.io/badge/Backend-6D28D9?style=flat-square" alt="Backend" />
-  <img src="https://img.shields.io/badge/Web3-8B5CF6?style=flat-square" alt="Web3" />
-  <img src="https://img.shields.io/badge/Cloud-A78BFA?style=flat-square" alt="Cloud" />
-  <img src="https://img.shields.io/badge/Databases-C084FC?style=flat-square" alt="Databases" />
-</p>
-
----
-
 ### ✧ GitHub Analytics
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Alsnj20/Alsnj20/stats-output/stats.svg" height="150" alt="GitHub stats" />
-  <img src="https://raw.githubusercontent.com/Alsnj20/Alsnj20/languages-output/languages.svg" height="150" alt="Top languages" />
+  <img src="https://raw.githubusercontent.com/Alsnj20/Alsnj20/stats-output/stats.svg?v=2" height="150" alt="GitHub stats" />
+  <img src="https://raw.githubusercontent.com/Alsnj20/Alsnj20/languages-output/languages.svg?v=2" height="150" alt="Top languages" />
 </div>
 
 ---
