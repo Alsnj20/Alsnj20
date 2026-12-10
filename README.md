@@ -3,10 +3,13 @@
 </div>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Building+intelligent+systems+%E2%9C%A6;Designing+scalable+architectures+%E2%9C%A7;Exploring+what+comes+next+%E2%9C%A6" alt="Typing SVG" />
+</p>
+
+<p align="center">
   <b>Systems Engineering @ UNSA</b> · Arequipa, Peru<br/>
   I build AI-driven systems — multi-agent architectures, RAG pipelines, and scalable backends.
 </p>
-
 ---
 
 ### ✧ About Me
