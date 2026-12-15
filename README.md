@@ -42,8 +42,8 @@ Current focus:
 
 ### ✧ GitHub Analytics
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Alsnj20/Alsnj20/stats-output/stats.svg?v=2" height="150" alt="GitHub stats" />
+<!-- <div align="center">
+  <img src="https://raw.githubusercontent.com/Alsnj20/Alsnj20/stats-output/stats.svg?v=2" height="150" alt="GitHub stats" /> -->
   <img src="https://raw.githubusercontent.com/Alsnj20/Alsnj20/languages-output/languages.svg?v=2" height="150" alt="Top languages" />
 </div>
 
